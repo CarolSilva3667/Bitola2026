@@ -15,6 +15,7 @@ ou seja, qual vai ser a quantidade que ele precisa, qual espessura e se esse cab
 - Dart;
 - Chrome (web.javascript);
 - Figma;
+- Flutter;
 
 ## Como Executar
 1. Abra o Vs Code;
